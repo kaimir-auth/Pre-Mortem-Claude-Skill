@@ -49,7 +49,9 @@ Use it when you're making **one attempt** that **someone else will judge**, with
 
 **3.  One honest line:** a single short line on what's genuinely working in your favor.
 
-**4.  Fixes, only if you want them:** Claude asks whether you'd like to work on fixes. They come after you say yes, so the failure analysis stays clear.
+**4.  Reality Check (Base Rates & Bayesian Update):** *Optional.* Claude states the historical success rate for your specific type of attempt, lists your specific strengths and weaknesses, and gives a qualitative "posterior" — a rough, assumption-transparent sense of where you really stand (e.g., "Base rate 5% → ~15% because of your demo, but the judge mismatch keeps it low"). No formulas, no false precision.
+
+**5.  Fixes, only if you want them:** Claude asks whether you'd like to work on fixes. They come after you say yes, so the failure analysis stays clear.
 
 ---
 
@@ -99,7 +101,8 @@ pre-mortem/
     ├── curse-of-knowledge.md
     ├── outside-view.md
     ├── disconfirming-evidence.md
-    └── planning-blind-spots.md
+    ├── planning-blind-spots.md
+    └── bayesian-updating.md      # qualitative base rates & Bayesian updating
 ```
 
 The checklists list **problems only, never fixes**. Claude opens only the notes that fit your situation.
@@ -115,6 +118,7 @@ The checklists list **problems only, never fixes**. Claude opens only the notes 
 | 🌍 **Outside view** | Judge by how entries like yours usually fare, not just your own story. |
 | 🔍 **Disconfirming evidence** | Look for what you *haven't* checked, not just facts that support you. |
 | ⏳ **Planning blind spots** | People underestimate time and last-minute problems. |
+| 📊 **Bayesian updating** | Start with the historical base rate, then qualitatively adjust for your specific evidence — no math, just honest reasoning. |
 
 ---
 
